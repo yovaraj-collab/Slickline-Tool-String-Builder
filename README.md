@@ -84,9 +84,6 @@ Caveat: a wrapped raster is ~33% larger than the original (base64 overhead), and
 that references external fonts or images by URL will not render on the canvas — self-contained
 SVGs only.
 
-![Uploading image.png…]()
-
-
 ### OD calibration
 
 Drag the two yellow guides onto the tool body's outer edges and state what OD that width
