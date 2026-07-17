@@ -61,7 +61,6 @@ If you link a folder, an `inventory.json` sitting beside the HTML is picked up a
 > manufacturer data sheets before use.
 
 ---
-<img width="904" height="1125" alt="image" src="https://github.com/user-attachments/assets/9924a12c-9a57-4c03-9243-c47828d0920e" />
 
 ## Accessory images
 
@@ -172,6 +171,7 @@ The same renderer produces the schematic embedded in the A4 sheet and the Excel 
   resolved from the images folder or browser storage on load.
 
 ---
+<img width="881" height="1125" alt="image" src="https://github.com/user-attachments/assets/4b715a50-ea95-4cb0-87b1-305da0f8a481" />
 
 ## Storage
 
