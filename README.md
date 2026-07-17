@@ -38,6 +38,8 @@ the page loads.
 6. **Print A4**, **Export to Excel**, or **Save CSV**.
 
 ---
+<img width="1837" height="902" alt="image" src="https://github.com/user-attachments/assets/ab1f86ba-643f-4ab9-9b8c-d77847e09d88" />
+
 
 ## Inventory
 
@@ -59,6 +61,7 @@ If you link a folder, an `inventory.json` sitting beside the HTML is picked up a
 > manufacturer data sheets before use.
 
 ---
+<img width="904" height="1125" alt="image" src="https://github.com/user-attachments/assets/9924a12c-9a57-4c03-9243-c47828d0920e" />
 
 ## Accessory images
 
@@ -81,6 +84,9 @@ PNG, JPG, BMP and SVG are all accepted, and all of them are saved as `<Tool_Name
 Caveat: a wrapped raster is ~33% larger than the original (base64 overhead), and an uploaded SVG
 that references external fonts or images by URL will not render on the canvas — self-contained
 SVGs only.
+
+![Uploading image.png…]()
+
 
 ### OD calibration
 
