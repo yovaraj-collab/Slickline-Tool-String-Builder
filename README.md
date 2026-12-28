@@ -15,6 +15,8 @@ REACH YOVA for enquiry
 
 ## The two builds
 
+> **Availability:** the HTML files are not published in this repository. [Contact YK](https://www.linkedin.com/in/yovaraj/) for a copy.
+
 | File | Use it when |
 |---|---|
 | `slickline-toolstring-builder_local.html` | Working from a local copy — laptop, USB stick, rig desktop. Accessory images come from a folder you link, or from the browser's own storage. |
